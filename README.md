@@ -2,6 +2,7 @@
 
 file structure
 
+```js
 restaurant-website
 |
 |-client/         # customer-facing
@@ -27,3 +28,4 @@ restaurant-website
 |   |-----images/
 |
 |
+```
