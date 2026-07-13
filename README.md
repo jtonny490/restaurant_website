@@ -5,7 +5,7 @@ file structure
 ```js
 restaurant-website
 |
-|-client/         # customer-facing
+|-client/              # customer-facing
 |   |
 |   |-index.html
 |   |-menu.html
@@ -27,5 +27,14 @@ restaurant-website
 |   |
 |   |-----images/
 |
+|--staff/                      #staff dashboard
+|      |--dashboard.html
+|      |--orders.html
+|      |--reservation.html
+|      |--menu-management.html
+|      |--inventory.html
+|      |--employees.html
+|      |-- reports.html
 |
+|-----
 ```
