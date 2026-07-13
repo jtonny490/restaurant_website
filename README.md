@@ -36,5 +36,41 @@ restaurant-website
 |      |--employees.html
 |      |-- reports.html
 |
-|-----
+├── server/                     # backend
+│   ├── main.go
+│   │
+│   ├── routes/
+│   │   ├── auth.go
+│   │   ├── customers.go
+│   │   ├── employees.go
+│   │   ├── menu.go
+│   │   ├── orders.go
+│   │   ├── reservations.go
+│   │   └── payments.go
+│   │
+│   ├── handlers/
+│   │   ├── auth.go
+│   │   ├── customer.go
+│   │   ├── employee.go
+│   │   ├── menu.go
+│   │   ├── order.go
+│   │   ├── reservation.go
+│   │   └── payment.go
+│   │
+│   ├── models/
+│   │   ├── customer.go
+│   │   ├── employee.go
+│   │   ├── menu.go
+│   │   ├── order.go
+│   │   ├── reservation.go
+│   │   └── payment.go
+│   │
+│   ├── middleware/
+│   │   ├── auth.go
+│   │   ├── cors.go
+│   │   └── logger.go
+│   │
+│   └── database/
+│       ├── db.go
+│       └── schema.sql
 ```
