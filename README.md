@@ -1,1 +1,29 @@
 # restaurant_website
+
+file structure
+
+restaurant-website
+|
+|-client/         # customer-facing
+|   |
+|   |-index.html
+|   |-menu.html
+|   |-reservations.html
+|   |-oders.html
+|   |-contact.html
+|   |-login.html
+|   |- regester.html
+|   |
+|   |--css/
+|   |   |-style.css
+|   |   |-responsive.css
+|   |
+|   |---js/   
+|   |    |-app.js
+|   |    |-menu.js
+|   |    |-cart.js
+|   |    |-auth.js
+|   |
+|   |-----images/
+|
+|
