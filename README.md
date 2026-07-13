@@ -73,4 +73,11 @@ restaurant-website
 │   └── database/
 │       ├── db.go
 │       └── schema.sql
+│
+├── uploads/
+│
+├── .env
+├── go.mod
+├── go.sum
+└── README.md
 ```
